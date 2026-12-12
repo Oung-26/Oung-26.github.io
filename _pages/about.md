@@ -84,9 +84,6 @@ Jintuo Wang, Zhenghan Ding, **Hong Yang\*** and Xianqiang Yang
 - **A Type-independent Unknown Parameters Estimation Method for Lead Component**  
 **Hong Yang**, Xinpeng Liu, Weihua Liu, and Xianqiang Yang  
 ***IECON 2024 - 50th Annual Conference of the IEEE Industrial Electronics Society (CAA A), 2024*** [[paper](https://doi.org/10.1109/IECON55916.2024.10905933)]  
-- **Light and Wood: A Review of Optically Transparent Wood for Architectural Applications**  
-**Hong Yang**, Hang Wang, Taoyang Cai, Shangjie Ge-Zhang, Hongbo Mu  
-***Industrial Crops and Products, 2023*** [[paper](https://doi.org/10.1016/j.indcrop.2023.117287)]  
 - **A Fast Template Matching Method for Pose Estimation of Surface Mount Components**  
 Zhenghan Ding, **Hong Yang**, Ruohong Xu, and Xianqiang Yang  
 ***IEEE Transactions on Instrumentation and Measurement (TIM), 2026*** [[paper](https://doi.org/10.1109/TIM.2026.3711338)]
@@ -136,16 +133,20 @@ Jingpeng Cui, Xuebo Yang, **Hong Yang**, and Xianqiang Yang
 **Conference Reviewer:**  
 - AAAI Program Committee Members (PC) (AAAI Conference on Artificial Intelligence)
 - IECON (Annual Conference of the IEEE Industrial Electronics Society)
+- IEEE ICASSP (IEEE International Conference on Acoustics, Speech, and Signal Processing)
 - CAC (China Automation Congress)
 
 **Journal Reviewer:**  
 - IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)  
 - IEEE Transactions on Multimedia (TMM)  
 - IEEE Transactions on Instrumentation and Measurement (TIM)  
+- Pattern Recognition  
 - Neural Networks  
-- Neurocomputing  
+- Neurocomputing
+- Measurement  
 - Knowledge-Based Systems  
-- Expert Systems with Applications  
+- Expert Systems with Applications
+- Engineering Applications of Artificial Intelligence  
 - Applied Soft Computing  
 - Computer Vision and Image Understanding (CVIU)  
 - Information Sciences  
@@ -153,5 +154,8 @@ Jingpeng Cui, Xuebo Yang, **Hong Yang**, and Xianqiang Yang
 - Biomedical Signal Processing and Control (BSPC)  
 - Optics & Laser Technology (OLT)  
 - Pattern Recognition Letters  
-- Alexandria Engineering Journal  
+- Digital Signal Processing
+- Image and Vision Computing  
+- Alexandria Engineering Journal
+- Signal Processing
 - Signal Processing: Image Communication  
