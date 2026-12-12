@@ -90,15 +90,6 @@ Zhenghan Ding, **Hong Yang**, Ruohong Xu, and Xianqiang Yang
 - **Knowledge-Guided Multimodal Information Fusion for Few-Shot Defect Segmentation**  
 Jingpeng Cui, **Hong Yang**, and Xianqiang Yang  
 ***Information Sciences, 2026*** [[paper](https://doi.org/10.1016/j.ins.2026.124087)]  
-- **LMA-DETR: A Multi-Scale Detection Framework for Seed Defect Screening**  
-Hao Li, **Hong Yang**, Zhuqi Li, Wangyu Wu, Dongkui Chen, Xuanlong He, and Hongbo Mu  
-***Digital Signal Processing, 2025*** [[paper](https://doi.org/10.1016/j.dsp.2025.105639)]  
-- **MRI-based Diagnostic Model for Alzheimer’s Disease Using 3D-ResNet**  
-Dongkui Chen, **Hong Yang**, Hao Li, Xuanlong He, and Hongbo Mu  
-***Biomedical Physics & Engineering Express, 2025*** [[paper](https://doi.org/10.1088/2057-1976/add73d)]  
-- **SwinRes: A Hybrid Mmodel that Effectively Diagnoses COVID‐19 through X‐ray Lung Images**  
-Xuanlong He, **Hong Yang**, Jipan Xu, and Hongbo Mu  
-***International Journal of Imaging Systems and Technology, 2024*** [[paper](https://doi.org/10.1002/ima.23107)]  
 - **Bacnn: Multi-scale Feature Fusion-Based Bilinear Attention Convolutional Neural Network for Wood NIR Classification**  
 Zihao Wan, **Hong Yang**, Jipan Xu, Hongbo Mu, and Dawei Qi  
 ***Journal of Forestry Research, 2023*** [[paper](https://doi.org/10.1007/s11676-023-01652-z)]  
