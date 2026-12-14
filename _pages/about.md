@@ -128,25 +128,25 @@ Jingpeng Cui, Xuebo Yang, **Hong Yang**, and Xianqiang Yang
 - CAC (China Automation Congress)
 
 **Journal Reviewer:**  
-- IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)  
 - IEEE Transactions on Multimedia (TMM)  
+- IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)  
 - IEEE Transactions on Instrumentation and Measurement (TIM)  
 - Pattern Recognition  
+- Expert Systems with Applications (ESWA)  
+- Engineering Applications of Artificial Intelligence (EAAI)  
+- Knowledge-Based Systems (KBS)  
 - Neural Networks  
-- Neurocomputing
+- Information Sciences (INS)  
+- Applied Soft Computing (ASOC)  
+- Neurocomputing  
 - Measurement  
-- Knowledge-Based Systems  
-- Expert Systems with Applications
-- Engineering Applications of Artificial Intelligence  
-- Applied Soft Computing  
-- Computer Vision and Image Understanding (CVIU)  
-- Information Sciences  
-- Journal of Visual Communication and Image Representation (JVCI)  
-- Biomedical Signal Processing and Control (BSPC)  
 - Optics & Laser Technology (OLT)  
+- Signal Processing  
+- Biomedical Signal Processing and Control (BSPC)  
+- Computer Vision and Image Understanding (CVIU)  
+- Image and Vision Computing (IVC)  
 - Pattern Recognition Letters  
-- Digital Signal Processing
-- Image and Vision Computing  
-- Alexandria Engineering Journal
-- Signal Processing
-- Signal Processing: Image Communication  
+- Alexandria Engineering Journal  
+- Digital Signal Processing (DSP)  
+- Signal Processing: Image Communication (SPIC)  
+- Journal of Visual Communication and Image Representation (JVCI)  
