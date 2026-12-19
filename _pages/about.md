@@ -122,10 +122,11 @@ Jingpeng Cui, Xuebo Yang, **Hong Yang**, and Xianqiang Yang
 - Member of the **Chinese Association for Artificial Intelligence([CAAI](https://www.caai.cn/)) Young Professionals Committee**
 
 **Conference Reviewer:**  
-- AAAI Program Committee Members (PC) (AAAI Conference on Artificial Intelligence)
-- IECON (Annual Conference of the IEEE Industrial Electronics Society)
-- IEEE ICASSP (IEEE International Conference on Acoustics, Speech, and Signal Processing)
-- CAC (China Automation Congress)
+- CVPR Conference Reviewers (The IEEE/CVF Computer Vision and Pattern Recognition Conference (CVPR))   
+- AAAI Conference Program Committee (PC) (AAAI Conference on Artificial Intelligence)  
+- IECON (Annual Conference of the IEEE Industrial Electronics Society)  
+- IEEE ICASSP (IEEE International Conference on Acoustics, Speech, and Signal Processing)  
+- CAC (China Automation Congress)  
 
 **Journal Reviewer:**  
 - IEEE Transactions on Multimedia (TMM)  
