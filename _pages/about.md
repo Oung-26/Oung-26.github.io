@@ -37,41 +37,44 @@ A ***full publication list*** is available on [ResearchGate](https://www.researc
 - **Zero-Shot Learning for Limited Photon Budget Denoising in Structured Illumination Microscopy**  
 **Hong Yang** and Xianqiang Yang  
 ***IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI, CCF A, IF=20.4), 2025***  [[paper](https://doi.org/10.1109/TPAMI.2025.3612886)]  
-A zero-shot SIM denoising framework that trains from a single noisy image stack using SIM-specific resampling and physics-guided self-supervision for low-photon live-cell imaging.
+A zero-shot denoising framework that integrates SIM-specific resampling and physics-guided self-supervision to recover high-fidelity images from a single noisy SIM stack.
 
-- **Multi-View Single Scan Visual State Space Network for Efficient Image Super-Resolution**  
+- **Multi-View Single-Scan Visual State-Space Network for Efficient Image Super-Resolution**  
 **Hong Yang**, Weihua Liu, and Xianqiang Yang  
 ***IEEE Transactions on Image Processing (TIP, CCF A, IF=15.3), 2026***  [[paper](https://doi.org/10.1109/TIP.2026.3714851)]  
-We propose MVSSN, a multi-view visual state space network for efficient single image super-resolution that considers two-dimensional image topology while maintaining linear-time complexity.
+A visual state-space network that captures multi-view spatial dependencies across layers using a single selective scan per block for efficient image super-resolution.
 
 - **FASMNet: A Lightweight Frequency-Aware Split-Modulation Network for Efficient Image Super-Resolution**  
-**Hong Yang**, Ruohong Xu, and Xianqiang Yang  
+**Hong Yang**, Zhixiang Jia, Ruohong Xu, and Xianqiang Yang  
 ***IEEE Transactions on Multimedia (TMM, CCF A, IF=9.9), 2026*** [[paper](https://doi.org/10.1109/TMM.2026.3697641)]  
-A compact frequency-aware super-resolution network that dynamically modulates high-, mid-, and low-frequency features for efficient detail recovery.
+A compact frequency-aware super-resolution network that dynamically modulates low-, mid-, and high-frequency features for efficient detail recovery.
 
 - **PhySISR: A Self-Supervised Super-Resolution Framework for Industrial Vision with Physical Constraints**  
 **Hong Yang**, Ruohong Xu, and Xianqiang Yang  
 ***IEEE Transactions on Industrial Informatics (TII, IF=9.8), 2026*** [[paper](https://doi.org/10.1109/TII.2025.3648386)]  
- A physics-consistent self-supervised super-resolution framework for industrial vision that restores structural details without labeled data.
+ A self-supervised super-resolution framework that integrates region-aware noise simulation and physics-based optical degradation modeling to restore industrial images without paired training data.
 <!-- [[dataset](https://doi.org/10.6084/m9.figshare.28938005)] --> 
 
 - **Spatially Adaptive Vision Mamba for Efficient Industrial Image Super-Resolution**  
 **Hong Yang**, Zhixiang Jia, Zhenghan Ding, Weihua Liu, and Xianqiang Yang  
 ***IEEE Transactions on Industrial Informatics (TII, IF=9.8), 2026*** [[paper](https://doi.org/10.1109/TII.2026.3699019)]  
-An efficient Mamba-based super-resolution model that uses correlation-guided readout modulation to preserve fine industrial structures with low computational cost.
+A spatially adaptive Mamba network that modulates state readout using spatial correlations to preserve fine industrial structures under fixed scan paths.
 
 - **Spatial--Frequency Fusion via State Space Modeling for Efficient Image Super-Resolution**  
 **Hong Yang**, Tingxin Li, Jintuo Wang, and Xianqiang Yang  
 ***Pattern Recognition (PR, IF=9.1), 2026*** [[paper](https://doi.org/10.1016/j.patcog.2026.115206)]  
+A lightweight super-resolution model that integrates adaptive local detail modulation and four-axis state space modeling to improve spatial and frequency consistency.
 
 - **Self-Supervised Structured Illumination Microscopy Image Denoising Based on Multiresolution Analysis Resampling**  
 **Hong Yang** and Xianqiang Yang  
 ***IEEE Transactions on Instrumentation and Measurement (TIM, IF=7), 2025*** [[paper](https://doi.org/10.1109/TIM.2025.3575962)]  
-A self-supervised SIM denoising method that uses multiresolution-analysis resampling to build training pairs from noisy low-light microscopy data.
+A self-supervised SIM denoising method that constructs training pairs through multiresolution analysis resampling without requiring high-SNR reference images.
 
 - **Memory-Guided Adaptive Routing Network for Efficient Image Super-Resolution in Industrial Vision Systems**  
 Jintuo Wang, Zhenghan Ding, **Hong Yang\*** and Xianqiang Yang  
 ***IEEE Transactions on Industrial Informatics (TII, IF=9.8), 2026, Corresponding Author*** [[paper](https://doi.org/10.1109/TII.2026.3735364)]  
+A memory-guided adaptive routing network that combines sparse global attention with dense local texture reconstruction for efficient industrial image super-resolution.
+
 
 - **Physically-Inspired Self-Supervised Denoising for Structured Illumination Microscopy via Noise Decomposition and Recorruption**  
 **Hong Yang**, Ruohong Xu, and Xianqiang Yang  
