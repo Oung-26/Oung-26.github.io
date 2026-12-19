@@ -9,10 +9,11 @@ redirect_from:
 
 I am a Ph.D. in Control Science and Engineering at the Research Institute of Intelligent Control and Systems, [School of Astronautics](https://sa.hit.edu.cn/), Harbin Institute of Technology ([HIT](https://www.hit.edu.cn/)), Harbin, China.
 
-My research interests include computational optical imaging, image restoration and enhancement, precise visual inspection, computer vision, and deep learning. To date, I have authored or co-authored ~40 publications across journals and conferences, such as TPAMI, TIP, TMM, TII, and Pattern Recognition.
+My research interests lie at the intersection of computational imaging, low-level vision, and precision visual inspection. I am particularly interested in integrating physical imaging models with deep learning to recover high-quality images under challenging imaging conditions. My recent research focuses on self-supervised and zero-shot image restoration, low-photon fluorescence microscopy, and efficient image super-resolution for industrial vision.
 
+I have authored or co-authored approximately 40 papers in journals and conference proceedings, including IEEE TPAMI, TIP, TMM, TII, and Pattern Recognition. My research has been supported by the National Natural Science Foundation of China (NSFC) and the Fundamental Research Funds for the Central Universities.
 
-I am open to research collaborations. If you are interested in collaboration or academic exchange, feel free to contact me at [yangh23@stu.hit.edu.cn](https://oung-26.github.io/).
+I welcome research collaborations and academic exchanges. Please feel free to contact me at [yangh23@stu.hit.edu.cn](https://oung-26.github.io/).
 
 
 🔥 News
